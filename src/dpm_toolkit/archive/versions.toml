@@ -52,6 +52,8 @@ semver = "4.0.2"
 date = 2025-01-22
 revision = 2
 original = { url = "https://ebprstaewspublic01.blob.core.windows.net/public/tools-prod/documents/Big_Files/files/DPM%202.1/DPM2.0_release_4.0_2025_0115.zip", checksum = "sha256:4a15c982bed80dffcfb3a98743808083ecbb21ed61d1268e8f1708c4771deaa3" }
+archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.0-errata-2/dpm-4.0-errata-2-archive.zip", checksum = "sha256:95d21a75d397e223573655badd36ef1a066765e3801f2b77e1ee13f9c389dc6a" }
+converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.0-errata-2/dpm-4.0-errata-2-sqlite.zip", checksum = "sha256:08025917b6012f98437ed42af5a6a54ef4e2247356feaa86920b4dff0951baaf" }
 
 [[versions]]
 id = "4.0-errata-4"
@@ -222,6 +224,8 @@ semver = "4.4.0+hotfix.1"
 date = 2026-10-15
 revision = 1
 original = { url = "https://ebprstaewspublic01.blob.core.windows.net/public/tools-prod/assets/Reporting%20Framework/DPM2%20Database_v%204_4.zip", checksum = "sha256:76cffcfe7430ff8fc66c6566bcaf8feb7bf02e48501525212061fcb0eabd96e5" }
+archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4-hotfix-1/dpm-4.4-hotfix-1-archive.zip", checksum = "sha256:9d4d9137a31cc6425fc02302bcaf837d873c972cf2de2933cb81b365dcde1daa" }
+converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4-hotfix-1/dpm-4.4-hotfix-1-sqlite.zip", checksum = "sha256:4153b164f4c6fe4fdd21336651485aa369768a8a4af3353f4b036a53d753bf15" }
 
 [[versions]]
 id = "4.4-hotfix-2"
@@ -232,6 +236,8 @@ semver = "4.4.0+hotfix.2"
 date = 2026-11-25
 revision = 2
 original = { url = "https://www.eba.europa.eu/sites/default/files/2026-11/705ee9fa-2136-4468-88f6-9db44439f11f/DPM2_4.4_hotfix.zip", checksum = "sha256:17f6965bd001c75cefdd170de6ea4b366159f1708a5708e2b7fbd9be905d0a27" }
+archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4-hotfix-2/dpm-4.4-hotfix-2-archive.zip", checksum = "sha256:64f6ea031580526a9bd2bd04b157f2d398e36c735feb5862311db69751c71ea7" }
+converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4-hotfix-2/dpm-4.4-hotfix-2-sqlite.zip", checksum = "sha256:be794ff502066c9f9c021090241f56397b78d8d8cb4926618c1be2cd9bf66a01" }
 
 # Published by EBA as "Phase 2 - Draft", so it must not resolve as the latest release.
 [[versions]]
@@ -242,3 +248,5 @@ type = "draft"
 semver = "4.4.1-beta.1"
 date = 2026-12-18
 original = { url = "https://ebprstaewspublic01.blob.core.windows.net/public/tools-prod/assets/Reporting%20Framework/4.4/DPM2%20Database_v%204_4.1_20261217.accdb.zip", checksum = "sha256:2aadb7d4f32f45943fb9bf3df7dc6ba126625118c0ffcd2f746148b37a289594" }
+archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4.1-draft/dpm-4.4.1-draft-archive.zip", checksum = "sha256:6cd15b58a2a5f9b3bc71b3e1ae143eafea3f3daecb604fa89095457f53eacf80" }
+converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4.1-draft/dpm-4.4.1-draft-sqlite.zip", checksum = "sha256:710cf87e62fb9917645ad1bdff6b4526c9a3166a8e43eadb48dc525b5c424c7c" }
