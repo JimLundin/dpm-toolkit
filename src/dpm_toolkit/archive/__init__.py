@@ -1,6 +1,6 @@
 """Module for loading and managing version information."""
 
-from .download import download_source
+from .download import download_source, find_replaced_originals
 from .versions import (
     Group,
     Source,
@@ -20,6 +20,7 @@ __all__ = [
     "SourceType",
     "Version",
     "download_source",
+    "find_replaced_originals",
     "get_source",
     "get_version",
     "get_version_urls",

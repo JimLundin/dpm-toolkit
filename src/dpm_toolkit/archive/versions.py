@@ -22,6 +22,7 @@ class Source(TypedDict):
 
     url: str
     checksum: str
+    size: NotRequired[int]
 
 
 class Version(TypedDict):
