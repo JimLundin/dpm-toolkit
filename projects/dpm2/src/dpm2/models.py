@@ -295,6 +295,7 @@ class Item(DPM):
     )
     owner_id: Mapped[int] = mapped_column("OwnerID", ForeignKey(Organisation.org_id))
     item_id: Mapped[int] = mapped_column("ItemID", primary_key=True)
+    row_guid1: Mapped[str | None] = mapped_column("RowGUID1")
 
     unique_concept: Mapped[Concept | None] = relationship(foreign_keys=row_guid)
     owner: Mapped[Organisation] = relationship(foreign_keys=owner_id)
@@ -358,7 +359,7 @@ class Release(DPM):
     code: Mapped[str] = mapped_column("Code")
     date: Mapped[datetime.date] = mapped_column("Date")
     description: Mapped[str | None] = mapped_column("Description")
-    status: Mapped[Literal["released", "validation"]] = mapped_column("Status")
+    status: Mapped[Literal["released"]] = mapped_column("Status")
     is_current: Mapped[bool] = mapped_column("IsCurrent")
     row_guid: Mapped[uuid.UUID] = mapped_column(
         "RowGUID",
