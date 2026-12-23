@@ -130,7 +130,8 @@ jobs:
         run: |
           echo "Cache miss - downloading original Access database for ${{ matrix.version_id }}..."
           uv run dpm-toolkit download ${{ matrix.version_id }} --variant archive > temp.zip
-          unzip temp.zip -d ./databases/
+          # The Windows runners do not provide unzip in PowerShell
+          Expand-Archive -Path temp.zip -DestinationPath ./databases/ -Force
 
       - name: Verify cached database
         if: steps.cache-database.outputs.cache-hit == 'true'
