@@ -6,7 +6,7 @@ version = "3.2"
 type = "sample"
 semver = "3.2.0-alpha.1"
 date = 2023-06-13
-original = { url = "https://www.eba.europa.eu/assets/Reporting%20Framework/sample_dpm_2.0_database.zip", checksum = "sha256:4b032ebb59e8c1101dd2be68b66b365b7ef4001323282d85d85d67e1dc84f1a5" }
+original = { url = "https://www.eba.europa.eu/assets/Reporting%20Framework/sample_dpm_2.0_database.zip", checksum = "sha256:4b032ebb59e8c1101dd2be68b66b365b7ef4001323282d85d85d67e1dc84f1a5", size = 41963733 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-3.2-sample/dpm-3.2-sample-archive.zip", checksum = "sha256:ef81c2a93366b702b4143e824f907668d1b017a3e45ee74e01f10e1db3993b9b" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-3.2-sample/dpm-3.2-sample-sqlite.zip", checksum = "sha256:7bfae14dc38e1672224b47974bb962bfd8363351fa7884773cf9a12f80dfdc2e" }
 
@@ -17,7 +17,7 @@ version = "3.5"
 type = "sample"
 semver = "3.5.0-alpha.1"
 date = 2024-07-09
-original = { url = "https://www.eba.europa.eu/sites/default/files/2024-07/39caec2e-4ede-4418-91c5-1190e03b9034/dpm_databse_3.5_dpm_2.0.zip", checksum = "sha256:683ed571fb6a6b9a1d4881a2c0ab3896df2d487a6ce1773f6db1b5b0accc18a2" }
+original = { url = "https://www.eba.europa.eu/sites/default/files/2024-07/39caec2e-4ede-4418-91c5-1190e03b9034/dpm_databse_3.5_dpm_2.0.zip", checksum = "sha256:683ed571fb6a6b9a1d4881a2c0ab3896df2d487a6ce1773f6db1b5b0accc18a2", size = 112504141 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-3.5-sample/dpm-3.5-sample-archive.zip", checksum = "sha256:b9e281f7be3f7315beae2f6bfb03b69557ded6906a329c9e338df378f9470cfd" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-3.5-sample/dpm-3.5-sample-sqlite.zip", checksum = "sha256:e6bbede8fcb02961fd73650e994755ba1c822c456ed5e33722bc9d38c4b01ef4" }
 
@@ -28,7 +28,7 @@ version = "4.0"
 type = "draft"
 semver = "4.0.0-beta.1"
 date = 2024-10-28
-original = { url = "https://www.eba.europa.eu/sites/default/files/2024-10/9af4a241-1a4e-4ee4-9eb0-5f61648522e2/dpm_2.0_release_4.0.zip", checksum = "sha256:5383693c3d19cf06439b395bb42381eea2c95eb60ae5635ee824fdc0c92071b6" }
+original = { url = "https://www.eba.europa.eu/sites/default/files/2024-10/9af4a241-1a4e-4ee4-9eb0-5f61648522e2/dpm_2.0_release_4.0.zip", checksum = "sha256:5383693c3d19cf06439b395bb42381eea2c95eb60ae5635ee824fdc0c92071b6", size = 144684039 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.0-draft/dpm-4.0-draft-archive.zip", checksum = "sha256:afcb1ca94660943afc23e1b62db4746a74589c3f0fe644f75ce4e06b11039fc7" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.0-draft/dpm-4.0-draft-sqlite.zip", checksum = "sha256:edd9ef220c14e571efcd521d88d2c63c44804b2dff31ce511b07fcffada1a193" }
 
@@ -39,7 +39,7 @@ version = "4.0"
 type = "release"
 semver = "4.0.0"
 date = 2024-12-19
-original = { url = "https://www.eba.europa.eu/sites/default/files/2024-12/11b02b99-1486-4a54-815d-289558589773/dpm_2.0_release_4.0.zip", checksum = "sha256:968553d3058a4851c4ad0d937fc5e6b2813e4ce2f127cf842922d7b716c99072" }
+original = { url = "https://www.eba.europa.eu/sites/default/files/2024-12/11b02b99-1486-4a54-815d-289558589773/dpm_2.0_release_4.0.zip", checksum = "sha256:968553d3058a4851c4ad0d937fc5e6b2813e4ce2f127cf842922d7b716c99072", size = 148103587 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.0-release/dpm-4.0-release-archive.zip", checksum = "sha256:cd1b7765575f76be9c3db07b6dcd0a1f9a07c913886090ecaa833f6aa34498a5" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.0-release/dpm-4.0-release-sqlite.zip", checksum = "sha256:e411694398991170095f6f87dd1b5de871823e8646b3d04cdfc354bc22cfdbb1" }
 
@@ -51,7 +51,7 @@ type = "errata"
 semver = "4.0.2"
 date = 2025-01-22
 revision = 2
-original = { url = "https://ebprstaewspublic01.blob.core.windows.net/public/tools-prod/documents/Big_Files/files/DPM%202.1/DPM2.0_release_4.0_2025_0115.zip", checksum = "sha256:4a15c982bed80dffcfb3a98743808083ecbb21ed61d1268e8f1708c4771deaa3" }
+original = { url = "https://ebprstaewspublic01.blob.core.windows.net/public/tools-prod/documents/Big_Files/files/DPM%202.1/DPM2.0_release_4.0_2025_0115.zip", checksum = "sha256:4a15c982bed80dffcfb3a98743808083ecbb21ed61d1268e8f1708c4771deaa3", size = 149264700 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.0-errata-2/dpm-4.0-errata-2-archive.zip", checksum = "sha256:95d21a75d397e223573655badd36ef1a066765e3801f2b77e1ee13f9c389dc6a" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.0-errata-2/dpm-4.0-errata-2-sqlite.zip", checksum = "sha256:08025917b6012f98437ed42af5a6a54ef4e2247356feaa86920b4dff0951baaf" }
 
@@ -63,7 +63,7 @@ type = "errata"
 semver = "4.0.4"
 date = 2025-03-10
 revision = 4
-original = { url = "https://www.eba.europa.eu/sites/default/files/2025-03/c235b72f-d5fc-4ba3-a79c-23b5ad2a9eea/DPM2.0_release_4.0-2025-03-10.zip", checksum = "sha256:10a12344a4b262fd2ceb3f0914b99ddc3f5440baca7f3f0e4261c10c9e2d1527" }
+original = { url = "https://www.eba.europa.eu/sites/default/files/2025-03/c235b72f-d5fc-4ba3-a79c-23b5ad2a9eea/DPM2.0_release_4.0-2025-03-10.zip", checksum = "sha256:10a12344a4b262fd2ceb3f0914b99ddc3f5440baca7f3f0e4261c10c9e2d1527", size = 135538799 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.0-errata-4/dpm-4.0-errata-4-archive.zip", checksum = "sha256:8e4ceec7bba4552361025fe3f84d108ae4f9f6b402dae07b2526bceb50123434" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.0-errata-4/dpm-4.0-errata-4-sqlite.zip", checksum = "sha256:18f590a5f82986fabf4f0a1565e47435d3ce32c0c70b06758724fef103e7e3b8" }
 
@@ -75,7 +75,7 @@ type = "errata"
 semver = "4.0.5"
 date = 2025-03-20
 revision = 5
-original = { url = "https://www.eba.europa.eu/sites/default/files/2025-03/1cd56b9d-5919-4071-91e9-3d8a3ccff9e5/DPM2.0_release_4.0_2025-03-20.zip", checksum = "sha256:e078520be280e65c4af861037b3831cbedcd2d8251247afb53649c0fe49c3fab" }
+original = { url = "https://www.eba.europa.eu/sites/default/files/2025-03/1cd56b9d-5919-4071-91e9-3d8a3ccff9e5/DPM2.0_release_4.0_2025-03-20.zip", checksum = "sha256:e078520be280e65c4af861037b3831cbedcd2d8251247afb53649c0fe49c3fab", size = 135554567 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.0-errata-5/dpm-4.0-errata-5-archive.zip", checksum = "sha256:b87f23eb88614f926be475c4ce6cf8785519f49a236dd0357c5a13324a017250" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.0-errata-5/dpm-4.0-errata-5-sqlite.zip", checksum = "sha256:7c45d3ce82777fc0e37a9bb753e1698dd7c58dacfebc8123bbb7875a1204d268" }
 
@@ -86,7 +86,7 @@ version = "4.1"
 type = "draft"
 semver = "4.1.0-beta.1"
 date = 2025-03-27
-original = { url = "https://www.eba.europa.eu/sites/default/files/2025-03/d931f7ac-0493-42c8-8e7a-3207c5479131/DPM%20Database%202.0%20%28release%204.1%20draft%29.zip", checksum = "sha256:1ee08badae303b67a578ff6f4d6bd40469968e8391f833f6d7fbdb568c742f3a" }
+original = { url = "https://www.eba.europa.eu/sites/default/files/2025-03/d931f7ac-0493-42c8-8e7a-3207c5479131/DPM%20Database%202.0%20%28release%204.1%20draft%29.zip", checksum = "sha256:1ee08badae303b67a578ff6f4d6bd40469968e8391f833f6d7fbdb568c742f3a", size = 150042873 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.1-draft/dpm-4.1-draft-archive.zip", checksum = "sha256:8d6115e6d2079067c77b2d0ba2654f59cc2087606cc65ce86e17b672e3d543b9" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.1-draft/dpm-4.1-draft-sqlite.zip", checksum = "sha256:74a897f004a28f871cf423343ab46757be0694f55583554d51f785af58b4f2ab" }
 
@@ -97,7 +97,7 @@ version = "4.1"
 type = "final"
 semver = "4.1.0"
 date = 2025-05-28
-original = { url = "https://www.eba.europa.eu/sites/default/files/2025-05/b0fb26ab-265c-41f9-9c8d-72b3f8895143/DPM%202.0%20release%204.1.zip", checksum = "sha256:78e76caae549b3659e4a9073867f66182c54af0ebe29132b369e4a97ab8cb043" }
+original = { url = "https://www.eba.europa.eu/sites/default/files/2025-05/b0fb26ab-265c-41f9-9c8d-72b3f8895143/DPM%202.0%20release%204.1.zip", checksum = "sha256:78e76caae549b3659e4a9073867f66182c54af0ebe29132b369e4a97ab8cb043", size = 147860023 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.1-final/dpm-4.1-final-archive.zip", checksum = "sha256:ce8032c46f85dae64c4f49f69e1f4932fe09f70dd722b5a040eebef072c7c3ed" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.1-final/dpm-4.1-final-sqlite.zip", checksum = "sha256:07d98cf4a43c9c1906f97adec616705664ccc172af8ea82d631bf3e73945efbd" }
 
@@ -109,7 +109,7 @@ type = "errata"
 semver = "4.1.1"
 date = 2025-07-04
 revision = 1
-original = { url = "https://www.eba.europa.eu/sites/default/files/2025-07/c5e64c91-0e04-4419-8943-4963271ed983/DPM%202.0%20%20Database_v%204_1_20250625.accdb_.zip", checksum = "sha256:5052ecf687e0b4ce9ee2ed9b8158ffd0f161da57929bb129b2b835688e82fec3" }
+original = { url = "https://www.eba.europa.eu/sites/default/files/2025-07/c5e64c91-0e04-4419-8943-4963271ed983/DPM%202.0%20%20Database_v%204_1_20250625.accdb_.zip", checksum = "sha256:5052ecf687e0b4ce9ee2ed9b8158ffd0f161da57929bb129b2b835688e82fec3", size = 146467450 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.1-errata-1/dpm-4.1-errata-1-archive.zip", checksum = "sha256:d06cfa01135e946ba68fa16a059bd54197b292d9d13bf308745edc643d043b32" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.1-errata-1/dpm-4.1-errata-1-sqlite.zip", checksum = "sha256:3de5bc256322b24689694c15a352435f483ef8d29548fb249a0257e48545ed76" }
 
@@ -120,7 +120,7 @@ version = "4.2"
 type = "draft"
 semver = "4.2.0-beta.1"
 date = 2025-09-05
-original = { url = "https://www.eba.europa.eu/sites/default/files/2025-09/2e9220cc-2fb6-4af2-8ff8-5e870882380a/DPM2%20Database_Release%204.2%28draft%29.accdb_.zip", checksum = "sha256:cbeeb1ff940f8388480fb358d4bd2a8b85498901e614c4fe536129a6ca536004" }
+original = { url = "https://www.eba.europa.eu/sites/default/files/2025-09/2e9220cc-2fb6-4af2-8ff8-5e870882380a/DPM2%20Database_Release%204.2%28draft%29.accdb_.zip", checksum = "sha256:cbeeb1ff940f8388480fb358d4bd2a8b85498901e614c4fe536129a6ca536004", size = 166298482 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.2-draft/dpm-4.2-draft-archive.zip", checksum = "sha256:0707f799bf16fe0edb1bacb2a283ebb00bff09972a5f9e0836e27d7380a2f9a0" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.2-draft/dpm-4.2-draft-sqlite.zip", checksum = "sha256:7b9e12c9e54f78d1f34085fd8f0edcde68f7a9c337d0cf3b0e43a67b05d07caf" }
 
@@ -131,7 +131,7 @@ version = "4.2"
 type = "release"
 semver = "4.2.0"
 date = 2025-11-25
-original = { url = "https://www.eba.europa.eu/sites/default/files/2025-11/d67068fe-6327-4890-9163-3a9fcdabb58f/DPM2%20Database_v%204_2_20251125.zip", checksum = "sha256:4f6f62422ac2bbef7a5d8da969e61a81e653dfcec6bdccc1f5c9197a8392d5c0" }
+original = { url = "https://www.eba.europa.eu/sites/default/files/2025-11/d67068fe-6327-4890-9163-3a9fcdabb58f/DPM2%20Database_v%204_2_20251125.zip", checksum = "sha256:4f6f62422ac2bbef7a5d8da969e61a81e653dfcec6bdccc1f5c9197a8392d5c0", size = 185050047 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.2-release/dpm-4.2-release-archive.zip", checksum = "sha256:d39647be04e05553c9cc73b1dcd2339d16d7775a9a32b9473392be602fb78b88" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.2-release/dpm-4.2-release-sqlite.zip", checksum = "sha256:c07ea01529906e5a8d6150e7018c4a0c48a5141dca727a5d05a43694b9353d67" }
 
@@ -142,7 +142,7 @@ version = "4.2"
 type = "hotfix"
 semver = "4.2.0+hotfix.1"
 date = 2026-01-13
-original = { url = "https://www.eba.europa.eu/sites/default/files/2026-01/e668e399-7c0e-418a-bd3b-bfa573fa2b2a/DPM2%20Database_v%204_2_hotfix.zip", checksum = "sha256:66b0ce493f2239b6db4fe5069980280aaf0e48d47add15704f94fe472ae80699" }
+original = { url = "https://www.eba.europa.eu/sites/default/files/2026-01/e668e399-7c0e-418a-bd3b-bfa573fa2b2a/DPM2%20Database_v%204_2_hotfix.zip", checksum = "sha256:66b0ce493f2239b6db4fe5069980280aaf0e48d47add15704f94fe472ae80699", size = 184915297 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.2-hotfix/dpm-4.2-hotfix-archive.zip", checksum = "sha256:22f9bc19a5cc127b92da37947a0076e01c2f9c36ab99cc61168af50c34d9e28c" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.2-hotfix/dpm-4.2-hotfix-sqlite.zip", checksum = "sha256:7ccfd7b7d553626975848a9e48ef05320796f5d97acb92286e382eca25c1d858" }
 
@@ -154,7 +154,7 @@ type = "errata"
 semver = "4.2.1"
 date = 2026-02-27
 revision = 1
-original = { url = "https://www.eba.europa.eu/sites/default/files/2026-02/ad0d2577-a1eb-4826-a249-a1f7701c6796/DPM2%20Database_v_4_2_1.zip", checksum = "sha256:0d1c0e608c98f01dc338a98e8e5f700c0fa2a2437cbef724fb8fc52618b4b74d" }
+original = { url = "https://www.eba.europa.eu/sites/default/files/2026-02/ad0d2577-a1eb-4826-a249-a1f7701c6796/DPM2%20Database_v_4_2_1.zip", checksum = "sha256:0d1c0e608c98f01dc338a98e8e5f700c0fa2a2437cbef724fb8fc52618b4b74d", size = 167170880 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.2-errata-1/dpm-4.2-errata-1-archive.zip", checksum = "sha256:400f534ef8e98d8af290c0e19bc3fc57ae7ed1418e91a0a2a58d4a23842c7493" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.2-errata-1/dpm-4.2-errata-1-sqlite.zip", checksum = "sha256:8448571bb6463147cee03809b70086d4ebbffa36ca433be4858332750ef3619d" }
 
@@ -165,7 +165,7 @@ version = "4.3"
 type = "draft"
 semver = "4.3.0-beta.1"
 date = 2026-04-16
-original = { url = "https://www.eba.europa.eu/sites/default/files/2026-04/a0cbe984-bb81-4546-bb27-a1cb87b8603a/DPM2%20Database_v4.3_draft.accdb_.zip", checksum = "sha256:edb25fb5273c4a4728028c33ec542fadbdb12bcc9b764ba22e067fdd022325ba" }
+original = { url = "https://www.eba.europa.eu/sites/default/files/2026-04/a0cbe984-bb81-4546-bb27-a1cb87b8603a/DPM2%20Database_v4.3_draft.accdb_.zip", checksum = "sha256:edb25fb5273c4a4728028c33ec542fadbdb12bcc9b764ba22e067fdd022325ba", size = 178459188 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.3-draft/dpm-4.3-draft-archive.zip", checksum = "sha256:672eebacfee9674e1891dc0efab8db5d6bdd964f31ae14c88c66ebf8852111e2" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.3-draft/dpm-4.3-draft-sqlite.zip", checksum = "sha256:07544a35b5c73f1122b928c13d1848931ea812894043068e3066d03a23d85a46" }
 
@@ -188,7 +188,7 @@ type = "errata"
 semver = "4.3.1"
 date = 2026-07-17
 revision = 1
-original = { url = "https://ebprstaewspublic01.blob.core.windows.net/public/tools-prod/documents/Big_Files/files/Reporting%20framework%204.3/DPM2%20Database_v%204_3.zip", checksum = "sha256:f2d802f1430879cf085d21e2279630d7a10e1207e2a100ab01188136cf0b2cac" }
+original = { url = "https://ebprstaewspublic01.blob.core.windows.net/public/tools-prod/documents/Big_Files/files/Reporting%20framework%204.3/DPM2%20Database_v%204_3.zip", checksum = "sha256:f2d802f1430879cf085d21e2279630d7a10e1207e2a100ab01188136cf0b2cac", size = 199891835 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.3-errata-1/dpm-4.3-errata-1-archive.zip", checksum = "sha256:6d28ea2807aecb39823addf91eb9e42b4af5f2b53ebfeb15bedf3b70f25e3484" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.3-errata-1/dpm-4.3-errata-1-sqlite.zip", checksum = "sha256:f83fbdd2f387bc88b507f604b41cd1ce89707f55004ab59b01eb53d5fb1acea5" }
 
@@ -199,7 +199,7 @@ version = "4.4"
 type = "draft"
 semver = "4.4.0-beta.1"
 date = 2026-07-24
-original = { url = "https://ebprstaewspublic01.blob.core.windows.net/public/tools-prod/documents/Big_Files/files/Reporting%20framework%204.4/DPM2%20Database_v%204_4_draft.zip", checksum = "sha256:f20c97206ef71d7dd4dd86250880ef53ea7bb7fbe382ad02ed3508e4ccb3c460" }
+original = { url = "https://ebprstaewspublic01.blob.core.windows.net/public/tools-prod/documents/Big_Files/files/Reporting%20framework%204.4/DPM2%20Database_v%204_4_draft.zip", checksum = "sha256:f20c97206ef71d7dd4dd86250880ef53ea7bb7fbe382ad02ed3508e4ccb3c460", size = 201445046 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4-draft/dpm-4.4-draft-archive.zip", checksum = "sha256:926189370ac2b548c8f92d09975ae31d98bce4ac62179a3d51b4fffead932718" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4-draft/dpm-4.4-draft-sqlite.zip", checksum = "sha256:04422d08d7027d22ba3bb28d94a96c79cba1e11b348cf8b771c53ec40997ad02" }
 
@@ -210,7 +210,7 @@ version = "4.4"
 type = "release"
 semver = "4.4.0"
 date = 2026-10-12
-original = { url = "https://ebprstaewspublic01.blob.core.windows.net/public/tools-prod/assets/Reporting%20Framework/DPM2%20Database_v%204_4.zip", checksum = "sha256:477dc96f4ff1324b537a526268f084b35b4e980d8cb47e464084475a9213b5b9" }
+original = { url = "https://ebprstaewspublic01.blob.core.windows.net/public/tools-prod/assets/Reporting%20Framework/DPM2%20Database_v%204_4.zip", checksum = "sha256:477dc96f4ff1324b537a526268f084b35b4e980d8cb47e464084475a9213b5b9", size = 189936198 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4-release/dpm-4.4-release-archive.zip", checksum = "sha256:9c367ddb378a71529e0c4c61a08e2214c92d5a93c47a83fc6b1a79749ab9c8bc" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4-release/dpm-4.4-release-sqlite.zip", checksum = "sha256:7c8a0834902de426fb449070dd7223abaf7e76299db23325db1ce5c6621045da" }
 
@@ -223,7 +223,7 @@ type = "hotfix"
 semver = "4.4.0+hotfix.1"
 date = 2026-10-15
 revision = 1
-original = { url = "https://ebprstaewspublic01.blob.core.windows.net/public/tools-prod/assets/Reporting%20Framework/DPM2%20Database_v%204_4.zip", checksum = "sha256:76cffcfe7430ff8fc66c6566bcaf8feb7bf02e48501525212061fcb0eabd96e5" }
+original = { url = "https://ebprstaewspublic01.blob.core.windows.net/public/tools-prod/assets/Reporting%20Framework/DPM2%20Database_v%204_4.zip", checksum = "sha256:76cffcfe7430ff8fc66c6566bcaf8feb7bf02e48501525212061fcb0eabd96e5", size = 189939275 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4-hotfix-1/dpm-4.4-hotfix-1-archive.zip", checksum = "sha256:9d4d9137a31cc6425fc02302bcaf837d873c972cf2de2933cb81b365dcde1daa" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4-hotfix-1/dpm-4.4-hotfix-1-sqlite.zip", checksum = "sha256:4153b164f4c6fe4fdd21336651485aa369768a8a4af3353f4b036a53d753bf15" }
 
@@ -235,7 +235,7 @@ type = "hotfix"
 semver = "4.4.0+hotfix.2"
 date = 2026-11-25
 revision = 2
-original = { url = "https://www.eba.europa.eu/sites/default/files/2026-11/705ee9fa-2136-4468-88f6-9db44439f11f/DPM2_4.4_hotfix.zip", checksum = "sha256:17f6965bd001c75cefdd170de6ea4b366159f1708a5708e2b7fbd9be905d0a27" }
+original = { url = "https://www.eba.europa.eu/sites/default/files/2026-11/705ee9fa-2136-4468-88f6-9db44439f11f/DPM2_4.4_hotfix.zip", checksum = "sha256:17f6965bd001c75cefdd170de6ea4b366159f1708a5708e2b7fbd9be905d0a27", size = 191582577 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4-hotfix-2/dpm-4.4-hotfix-2-archive.zip", checksum = "sha256:64f6ea031580526a9bd2bd04b157f2d398e36c735feb5862311db69751c71ea7" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4-hotfix-2/dpm-4.4-hotfix-2-sqlite.zip", checksum = "sha256:be794ff502066c9f9c021090241f56397b78d8d8cb4926618c1be2cd9bf66a01" }
 
@@ -247,6 +247,6 @@ version = "4.4"
 type = "draft"
 semver = "4.4.1-beta.1"
 date = 2026-12-18
-original = { url = "https://ebprstaewspublic01.blob.core.windows.net/public/tools-prod/assets/Reporting%20Framework/4.4/DPM2%20Database_v%204_4.1_20261217.accdb.zip", checksum = "sha256:2aadb7d4f32f45943fb9bf3df7dc6ba126625118c0ffcd2f746148b37a289594" }
+original = { url = "https://ebprstaewspublic01.blob.core.windows.net/public/tools-prod/assets/Reporting%20Framework/4.4/DPM2%20Database_v%204_4.1_20261217.accdb.zip", checksum = "sha256:2aadb7d4f32f45943fb9bf3df7dc6ba126625118c0ffcd2f746148b37a289594", size = 237885111 }
 archive = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4.1-draft/dpm-4.4.1-draft-archive.zip", checksum = "sha256:6cd15b58a2a5f9b3bc71b3e1ae143eafea3f3daecb604fa89095457f53eacf80" }
 converted = { url = "https://github.com/JimLundin/dpm-toolkit/releases/download/db-4.4.1-draft/dpm-4.4.1-draft-sqlite.zip", checksum = "sha256:710cf87e62fb9917645ad1bdff6b4526c9a3166a8e43eadb48dc525b5c424c7c" }

@@ -1,5 +1,5 @@
-# Automated workflow to check for new DPM database releases and create a PR
-# If new URLs are found, this will create a branch (or update existing one) and
+# Automated workflow to check for new or replaced DPM databases and create a PR
+# If any are found, this will create a branch (or update existing one) and
 # create/update a PR with the scrape results as a comment
 
 name: New download urls
